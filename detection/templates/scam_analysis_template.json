@@ -1,0 +1,17 @@
+{
+  "case_id": "",
+  "date_reported": "",
+  "scam_type": "",
+  "platform_url": "",
+  "attacker_contact": "",
+  "total_loss_usd": 0,
+  "red_flags": [],
+  "cognitive_biases_exploited": [],
+  "evidence": {
+    "screenshots": [],
+    "messages": [],
+    "transaction_ids": []
+  },
+  "recovery_actions_taken": [],
+  "authorities_notified": []
+}

@@ -1,0 +1,12 @@
+{
+  "case_id": "001-crypto-mentor",
+  "events": [
+    {"week": 1, "event": "Victor contacts James via DM", "type": "initial_contact"},
+    {"week": 2, "event": "Trust building — daily messages, fake credentials shown", "type": "grooming"},
+    {"week": 3, "event": "James deposits $1,000", "type": "initial_deposit"},
+    {"week": 4, "event": "Fake dashboard shows $15,000 balance", "type": "false_gains"},
+    {"week": 5, "event": "James requests withdrawal", "type": "withdrawal_attempt"},
+    {"week": 5, "event": "Platform demands $3,000 release fee", "type": "extraction"},
+    {"week": 6, "event": "Platform and Victor disappear", "type": "exit_scam"}
+  ]
+}

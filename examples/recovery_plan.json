@@ -1,0 +1,20 @@
+{
+  "case_id": "001",
+  "total_loss": 4000,
+  "immediate_actions": [
+    "Evidence preserved",
+    "Reported to ACCC Scamwatch",
+    "Reported to AFP",
+    "Bank contacted — chargeback not possible (crypto)"
+  ],
+  "medium_term": [
+    "Financial counselling booked",
+    "Police case number obtained",
+    "Identity monitoring enabled"
+  ],
+  "long_term": [
+    "Financial literacy course completed",
+    "Only using ASIC-registered platforms",
+    "48-hour rule implemented for all investments"
+  ]
+}

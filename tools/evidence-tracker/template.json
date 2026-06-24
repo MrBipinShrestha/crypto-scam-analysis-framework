@@ -1,0 +1,21 @@
+{
+  "case_id": "001",
+  "evidence_items": [
+    {
+      "id": "E001",
+      "type": "screenshot",
+      "description": "Fake trading dashboard showing $15,000 balance",
+      "date_collected": "2024-01-15",
+      "file": "dashboard_screenshot.png",
+      "relevance": "high"
+    },
+    {
+      "id": "E002",
+      "type": "message_log",
+      "description": "WhatsApp conversation with Victor",
+      "date_collected": "2024-01-15",
+      "file": "chat_export.txt",
+      "relevance": "high"
+    }
+  ]
+}

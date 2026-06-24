@@ -1,0 +1,45 @@
+CRYPTO MENTOR SCAM - ATTACK FLOW
+=================================
+
+[Victor - Attacker]
+        |
+        v
+[Joins crypto social media group]
+        |
+        v
+[Identifies target (James) via DM]
+        |
+        v
+[Builds trust over 2 weeks (authority + rapport)]
+        |
+        v
+[Shows fake profit screenshots (social proof)]
+        |
+        v
+[Invites James to "exclusive" platform]
+        |
+        v
+[James deposits $1,000]
+        |
+        v
+[Fake dashboard shows $15,000 balance]
+        |
+        v
+[James tries to withdraw]
+        |
+        v
+[Platform demands $3,000 "release fee"]
+        |
+        v
+[James pays release fee]
+        |
+        v
+[Victor + platform disappear]
+        |
+        v
+[James loses $4,000+ total]
+
+=================================
+TURNING POINT: Release fee demand
+RED FLAG: Legitimate platforms NEVER charge withdrawal fees
+=================================
