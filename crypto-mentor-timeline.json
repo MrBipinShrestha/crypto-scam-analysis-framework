@@ -1,0 +1,444 @@
+{
+  "case_metadata": {
+    "case_id": "001",
+    "case_name": "The Crypto Mentor",
+    "case_type": "Withdrawal-Fee Investment Fraud",
+    "victim_alias": "James",
+    "attacker_alias": "Victor",
+    "start_date": "2024-01-15",
+    "end_date": "2024-03-05",
+    "duration_days": 45,
+    "total_financial_loss": 4000,
+    "currency": "AUD",
+    "status": "Resolved - Reported to authorities",
+    "victim_age_range": "18-22",
+    "victim_profile": "University student, moderate tech knowledge, low financial literacy",
+    "region": "Australia",
+    "source_case": "MIT503 Information Security Assessment 3"
+  },
+  
+  "psychological_framework": {
+    "primary_biases": [
+      "Authority Bias",
+      "Sunk-Cost Fallacy",
+      "Social Proof",
+      "FOMO (Fear of Missing Out)"
+    ],
+    "attack_techniques": [
+      "Authority Framing",
+      "Social Proof via Fake Screenshots",
+      "Private Isolation",
+      "Incremental Commitment",
+      "Professional UI/UX",
+      "Withdrawal-Fee Scam"
+    ]
+  },
+
+  "timeline_events": [
+    {
+      "event_number": 1,
+      "date": "2024-01-15",
+      "day": 0,
+      "phase": "Initial Contact",
+      "event_title": "Victim joins cryptocurrency investment group on social media",
+      "event_description": "James discovers a cryptocurrency investment group on Facebook/Reddit and joins, looking for passive income opportunities.",
+      "actor": "victim",
+      "event_type": "initial_contact",
+      "psychological_element": "Interest in financial independence; curiosity about cryptocurrency investing",
+      "attacker_present": false,
+      "importance": "low"
+    },
+
+    {
+      "event_number": 2,
+      "date": "2024-01-18",
+      "day": 3,
+      "phase": "Initial Contact",
+      "event_title": "Attacker appears in group, posts fake trading profits",
+      "event_description": "Victor posts in the group chat with screenshot of fake trading dashboard showing $1,000 → $7,000 profit in 2 weeks.",
+      "actor": "attacker",
+      "event_type": "social_engineering",
+      "techniques": [
+        "Social Proof",
+        "Fake Evidence"
+      ],
+      "psychological_element": "Social proof: 'If others are making money, it must be real'",
+      "attacker_present": true,
+      "importance": "medium"
+    },
+
+    {
+      "event_number": 3,
+      "date": "2024-01-20",
+      "day": 5,
+      "phase": "Relationship Building",
+      "event_title": "Victor sends private DM offering exclusive mentorship",
+      "event_description": "Victor personally messages James: 'I noticed you in the group. I run an exclusive mentorship program for serious investors. DM me for details.'",
+      "actor": "attacker",
+      "event_type": "relationship_building",
+      "techniques": [
+        "Authority Framing",
+        "Scarcity Appeal",
+        "Private Isolation"
+      ],
+      "psychological_element": "Authority: 'He's clearly an expert'; Scarcity: 'Exclusive program'; Isolation: Moving to private conversation",
+      "attacker_present": true,
+      "importance": "high"
+    },
+
+    {
+      "event_number": 4,
+      "date": "2024-01-22",
+      "day": 7,
+      "phase": "Relationship Building",
+      "event_title": "Victor sends educational messages and trading tips",
+      "event_description": "Over 3-4 days, Victor sends detailed messages about trading strategies, market analysis, and 'proven' investment methods. Messages are well-written and use technical terminology to appear professional.",
+      "actor": "attacker",
+      "event_type": "trust_building",
+      "techniques": [
+        "Authority Building",
+        "Educational Framing"
+      ],
+      "psychological_element": "Victim perceives Victor as knowledgeable expert; lower defenses",
+      "attacker_present": true,
+      "importance": "medium"
+    },
+
+    {
+      "event_number": 5,
+      "date": "2024-01-27",
+      "day": 12,
+      "phase": "Trust Building",
+      "event_title": "Victor shows sample account dashboard with fake growth",
+      "event_description": "Victor shares screenshot of professional-looking trading dashboard. Shows fictional account with $1,000 initial deposit grown to $4,000 in 2 weeks using 'proven strategies.'",
+      "actor": "attacker",
+      "event_type": "deception",
+      "techniques": [
+        "Fake UI/UX",
+        "Social Proof",
+        "Professional Appearance"
+      ],
+      "psychological_element": "Professional interface = legitimate; Visual evidence appears conclusive",
+      "attacker_present": true,
+      "screenshot_provided": true,
+      "importance": "high"
+    },
+
+    {
+      "event_number": 6,
+      "date": "2024-01-30",
+      "day": 15,
+      "phase": "Trust Building",
+      "event_title": "Victor suggests James make a small 'test deposit'",
+      "event_description": "Victor: 'Let's start you with a small deposit to prove the system works. You can start with just $1,000 and see the returns yourself. No risk, just proof.' ",
+      "actor": "attacker",
+      "event_type": "financial_solicitation",
+      "techniques": [
+        "Low Initial Investment",
+        "False Security",
+        "Incremental Commitment"
+      ],
+      "psychological_element": "$1,000 seems low-risk; Victor framing removes perceived risk",
+      "attacker_present": true,
+      "importance": "high"
+    },
+
+    {
+      "event_number": 7,
+      "date": "2024-02-01",
+      "day": 17,
+      "phase": "Financial Commitment",
+      "event_title": "James deposits $1,000 AUD into platform",
+      "event_description": "James transfers $1,000 AUD to the wallet address provided by Victor. Victor immediately sends confirmation message and says 'Welcome to the program! Your account is now active. Watch your profits grow.' Sunk-cost fallacy begins.",
+      "actor": "victim",
+      "event_type": "financial_commitment",
+      "techniques": [
+        "Sunk-Cost Fallacy Initiation"
+      ],
+      "financial_impact": -1000,
+      "psychological_element": "Victim has now committed money; reluctance to admit being wrong",
+      "attacker_present": true,
+      "importance": "critical"
+    },
+
+    {
+      "event_number": 8,
+      "date": "2024-02-05",
+      "day": 21,
+      "phase": "False Profits",
+      "event_title": "Victor sends fake trading confirmations",
+      "event_description": "Victor sends screenshots showing trading activity and profits. Account balance shows growth: $1,000 → $1,500. Messages say 'Your account is performing well! Keep watching.'",
+      "actor": "attacker",
+      "event_type": "deception",
+      "techniques": [
+        "Fake Evidence",
+        "Incremental Gains"
+      ],
+      "psychological_element": "Initial validation of investment; sunk-cost fallacy deepens",
+      "attacker_present": true,
+      "fake_account_balance": 1500,
+      "importance": "high"
+    },
+
+    {
+      "event_number": 9,
+      "date": "2024-02-14",
+      "day": 30,
+      "phase": "False Profits",
+      "event_title": "Dashboard shows dramatic growth to $15,000",
+      "event_description": "Victor sends updated dashboard screenshot. Account balance now shows $15,000 (1,500% fictional return on $1,000). Victor: 'Incredible returns! This is why my students average 200% annually. Your discipline is paying off.'",
+      "actor": "attacker",
+      "event_type": "deception",
+      "techniques": [
+        "Fake Evidence",
+        "Emotional Validation",
+        "Unrealistic Returns"
+      ],
+      "psychological_element": "Emotional attachment to fictional wealth; greed + fear of missing more",
+      "attacker_present": true,
+      "fake_account_balance": 15000,
+      "importance": "critical"
+    },
+
+    {
+      "event_number": 10,
+      "date": "2024-02-20",
+      "day": 36,
+      "phase": "Escalation",
+      "event_title": "Victor suggests larger deposits to maximize returns",
+      "event_description": "Victor: 'Your discipline has paid off. To really accelerate returns, I recommend 3-5% monthly deposits. What about another $500-$1,000 this week? The market timing is perfect.' Pressure for more investment.",
+      "actor": "attacker",
+      "event_type": "escalation",
+      "techniques": [
+        "Sunk-Cost Fallacy Escalation",
+        "Incremental Gains",
+        "False Urgency"
+      ],
+      "psychological_element": "Victim feels pressure; higher sunk cost would make refusing harder",
+      "attacker_present": true,
+      "importance": "high"
+    },
+
+    {
+      "event_number": 11,
+      "date": "2024-02-28",
+      "day": 44,
+      "phase": "Turning Point",
+      "event_title": "James requests withdrawal to pay university expenses",
+      "event_description": "James needs $2,000 for upcoming university fees. He messages Victor: 'I need to withdraw $2,000. Can you process that for me?' This is the reality check moment.",
+      "actor": "victim",
+      "event_type": "withdrawal_request",
+      "psychological_element": "Cognitive dissonance: belief in fake profits meets real financial need",
+      "attacker_present": false,
+      "importance": "critical"
+    },
+
+    {
+      "event_number": 12,
+      "date": "2024-03-01",
+      "day": 45,
+      "phase": "Turning Point - RED FLAG",
+      "event_title": "Victor demands $3,000 'release fee' to unlock funds",
+      "event_description": "Victor responds: 'To release your funds, there's a processing and tax clearance fee. It's $3,000 to unlock your account and transfer your $15,000 to your bank. After that, you'll have full access.' THIS IS THE CLASSIC SCAM RED FLAG.",
+      "actor": "attacker",
+      "event_type": "scam_activation",
+      "techniques": [
+        "Withdrawal-Fee Scam",
+        "Authority Pressure",
+        "False Legitimacy"
+      ],
+      "red_flag_severity": "CRITICAL",
+      "red_flag_reason": "No legitimate platform charges fees to unlock your own money",
+      "psychological_element": "Peak sunk-cost fallacy: victim might pay $3K to recover fictional $15K",
+      "attacker_present": true,
+      "fee_amount": 3000,
+      "importance": "critical"
+    },
+
+    {
+      "event_number": 13,
+      "date": "2024-03-02",
+      "day": 46,
+      "phase": "Desperation",
+      "event_title": "Victor escalates pressure; claims account will be 'locked forever'",
+      "event_description": "Victor: 'This fee is only valid for 48 hours. After that, your account access expires and you lose everything. You need to act now.' High-pressure tactics; artificial urgency.",
+      "actor": "attacker",
+      "event_type": "pressure",
+      "techniques": [
+        "False Urgency",
+        "Threat of Loss",
+        "Authority Pressure"
+      ],
+      "psychological_element": "Peak panic; victim facing perceived loss of $15,000",
+      "attacker_present": true,
+      "importance": "high"
+    },
+
+    {
+      "event_number": 14,
+      "date": "2024-03-03",
+      "day": 47,
+      "phase": "Loss",
+      "event_title": "James borrows $3,000 from friend and transfers to Victor",
+      "event_description": "Desperate to 'recover' the $15,000, James borrows $3,000 from a friend and sends it to Victor's provided wallet address. Victor sends confirmation: 'Fee received. Processing your withdrawal now. You'll have full access in 24 hours.'",
+      "actor": "victim",
+      "event_type": "financial_loss",
+      "techniques": [
+        "Sunk-Cost Fallacy Peak"
+      ],
+      "financial_impact": -3000,
+      "additional_debt": 3000,
+      "psychological_element": "Victim takes on debt to recover fictional money",
+      "attacker_present": true,
+      "importance": "critical"
+    },
+
+    {
+      "event_number": 15,
+      "date": "2024-03-05",
+      "day": 49,
+      "phase": "Exit / Scam Completion",
+      "event_title": "Victor and platform disappear completely",
+      "event_description": "No contact from Victor for 48 hours. James tries accessing the platform — website is down. DMs to Victor get no response. Victor's social media profile is deleted. All contact information is dead. Total loss: $1,000 + $3,000 = $4,000 AUD.",
+      "actor": "attacker",
+      "event_type": "exit_scam",
+      "psychological_element": "Realization and shock; victim recognizes being scammed",
+      "attacker_present": false,
+      "total_loss_amount": 4000,
+      "importance": "critical"
+    },
+
+    {
+      "event_number": 16,
+      "date": "2024-03-06",
+      "day": 50,
+      "phase": "Post-Loss",
+      "event_title": "James reports to authorities and seeks support",
+      "event_description": "James reports the fraud to ACCC Scamwatch, Australian Federal Police (AFP), and FBI IC3 (cross-border component). Begins seeking financial and psychological support.",
+      "actor": "victim",
+      "event_type": "reporting",
+      "authorities_contacted": [
+        "ACCC Scamwatch",
+        "Australian Federal Police",
+        "FBI IC3"
+      ],
+      "importance": "high"
+    }
+  ],
+
+  "attack_analysis": {
+    "total_events": 16,
+    "phases": {
+      "Initial Contact": 2,
+      "Relationship Building": 2,
+      "Trust Building": 2,
+      "Financial Commitment": 1,
+      "False Profits": 2,
+      "Escalation": 1,
+      "Turning Point": 2,
+      "Desperation": 1,
+      "Loss": 1,
+      "Exit": 1,
+      "Post-Loss": 1
+    },
+    
+    "critical_events": [
+      "Day 5: Private DM from attacker (isolation begins)",
+      "Day 17: Initial $1,000 deposit (sunk cost initiated)",
+      "Day 30: Fake $15,000 balance (emotional attachment)",
+      "Day 45: $3,000 fee demand (RED FLAG - withdrawal-fee scam activation)",
+      "Day 47: $3,000 transferred (victim takes on debt)",
+      "Day 49: Attacker disappears (scam completion)"
+    ],
+
+    "red_flags_missed": [
+      {
+        "flag": "Unrealistic returns (1500% in 2 weeks)",
+        "severity": "CRITICAL",
+        "missed_by": "victim",
+        "why_missed": "Victim lacked financial literacy; trusted attacker's framing"
+      },
+      {
+        "flag": "No regulatory licensing shown",
+        "severity": "CRITICAL",
+        "missed_by": "victim",
+        "why_missed": "Victim didn't know to check ASIC or regulatory databases"
+      },
+      {
+        "flag": "Private communication only (no public presence)",
+        "severity": "HIGH",
+        "missed_by": "victim",
+        "why_missed": "Private conversation felt exclusive; victim liked personal attention"
+      },
+      {
+        "flag": "Withdrawal fee to unlock own money",
+        "severity": "CRITICAL",
+        "missed_by": "victim",
+        "why_missed": "Peak sunk-cost fallacy; victim willing to pay to recover"
+      },
+      {
+        "flag": "Mentor has no verifiable credential history",
+        "severity": "HIGH",
+        "missed_by": "victim",
+        "why_missed": "Victim never verified LinkedIn or checked references"
+      }
+    ],
+
+    "psychological_progression": [
+      {
+        "stage": "Trust Building (Days 0-15)",
+        "mechanism": "Authority Framing + Social Proof",
+        "victim_state": "Curious, hopeful"
+      },
+      {
+        "stage": "Commitment (Days 16-30)",
+        "mechanism": "Sunk-Cost Fallacy + Fake Profits",
+        "victim_state": "Invested, excited"
+      },
+      {
+        "stage": "Deepening (Days 31-44)",
+        "mechanism": "Incremental Gains + Greed",
+        "victim_state": "Attached, optimistic"
+      },
+      {
+        "stage": "Pressure (Days 45-47)",
+        "mechanism": "Withdrawal-Fee + Urgency",
+        "victim_state": "Panicked, desperate"
+      },
+      {
+        "stage": "Loss (Days 48-50)",
+        "mechanism": "Exit + Realization",
+        "victim_state": "Shocked, ashamed"
+      }
+    ]
+  },
+
+  "financial_summary": {
+    "initial_deposit": 1000,
+    "fee_payment": 3000,
+    "total_loss": 4000,
+    "additional_debt": 3000,
+    "fake_account_balance": 15000,
+    "percentage_of_deposit_lost": 100,
+    "recovery_prospects": "Low (<5%)"
+  },
+
+  "lessons_learned": [
+    "Authority bias is exploited through professional appearance + credentials framing",
+    "Sunk-cost fallacy deepens with each incremental gain, making withdrawal harder",
+    "Withdrawal-fee demands are universal red flag for cryptocurrency scams",
+    "Private communication prevents external verification and fact-checking",
+    "Regulatory licensing is the only reliable credential (not UI/UX quality)",
+    "Small initial deposits lower psychological defenses for later requests",
+    "Unrealistic returns (200%+) should trigger immediate skepticism"
+  ],
+
+  "prevention_applied": [
+    "Victim should have verified Victor's credentials on LinkedIn",
+    "Victim should have checked ASIC/regulatory databases",
+    "Victim should have tested small withdrawal before large deposits",
+    "Victim should have discussed with family/friends",
+    "Victim should have recognized 200%+ returns as unrealistic",
+    "Victim should have implemented 24-48 hour cooling-off period"
+  ]
+}
